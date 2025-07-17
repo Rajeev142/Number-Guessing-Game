@@ -1,0 +1,23 @@
+# Java class files
+*.class
+
+# Log files
+*.log
+
+# Compiled JAR files
+*.jar
+
+# BlueJ files
+*.ctxt
+
+# Eclipse / IntelliJ / VSCode folders
+/.classpath
+/.project
+/.settings/
+/.idea/
+/.vscode/
+
+# Maven / Gradle folders
+/target/
+/bin/
+/build/
