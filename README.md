@@ -73,7 +73,7 @@ Follow these steps to run the application locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Rajeev14/Number-Guessing-Game.git
+git clone https://github.com/Rajeev142/Number-Guessing-Game.git
 ```
 
 ### 2. Navigate to the Project Directory
